@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 20,
+    "duration": "monthly",
+    "description": "Perfect for beginners starting their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Locker room access",
+      "1 fitness assessment",
+      "Open gym hours (6am - 6pm)"
+    ],
+    "popular": false
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": 40,
+    "duration": "monthly",
+    "description": "Ideal for regular gym users who want more support.",
+    "features": [
+      "24/7 gym access",
+      "Access to group classes",
+      "2 personal training sessions",
+      "Diet consultation",
+      "Locker + shower access"
+    ],
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 70,
+    "duration": "monthly",
+    "description": "Best for serious fitness enthusiasts with full benefits.",
+    "features": [
+      "24/7 VIP access",
+      "Unlimited personal training",
+      "All group classes included",
+      "Custom workout & diet plan",
+      "Sauna & spa access",
+      "Priority support"
+    ],
+    "popular": false
+  }
+]
